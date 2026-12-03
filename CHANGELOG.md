@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 – 2026-12
+## 1.0.0 – 2026-12-03
 
 First public release of the JASPIS documentation. It supplements the GMDS 2017 abstract [doi:10.3205/17gmds117](https://doi.org/10.3205/17gmds117).
 

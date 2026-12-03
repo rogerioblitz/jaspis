@@ -8,6 +8,9 @@ authors:
     orcid: "https://orcid.org/0000-0002-4505-4593"
 license: CC-BY-NC-ND-4.0
 version: 1.0.0
+date-released: 2026-12-03
+doi: "10.5281/zenodo.24778479"
+repository-code: "https://github.com/rogerioblitz/jaspis"
 url: "https://rogerioblitz.com"
 preferred-citation:
   type: conference-paper

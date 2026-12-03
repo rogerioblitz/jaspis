@@ -3,6 +3,7 @@
 **Generic, standards-based generation of forms and documents as a service inside the hospital information system.**
 
 [![GMDS 2017](https://img.shields.io/badge/GMDS%202017-doi%3A10.3205%2F17gmds117-1f6feb)](https://doi.org/10.3205/17gmds117)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24778479.svg)](https://doi.org/10.5281/zenodo.24778479)
 ![Introduced](https://img.shields.io/badge/introduced-2016-6e7781)
 ![Licence](https://img.shields.io/badge/docs-CC%20BY--NC--ND%204.0-6e7781)
 
@@ -73,7 +74,7 @@ JASPIS introduced the factory pattern and the idea of “change by regeneration�
 
 > Blitz R, Dugas M. *Generische Erstellung von Formularen mit Jaspis.* 62. Jahrestagung der Deutschen Gesellschaft für Medizinische Informatik, Biometrie und Epidemiologie (GMDS), Oldenburg, 17.–21.09.2017. Düsseldorf: German Medical Science GMS Publishing House; 2017. DocAbstr. 286. [doi:10.3205/17gmds117](https://doi.org/10.3205/17gmds117)
 
-GitHub's “Cite this repository” uses [CITATION.cff](CITATION.cff).
+This documentation is archived on Zenodo: [doi:10.5281/zenodo.24778479](https://doi.org/10.5281/zenodo.24778479) (all versions). GitHub's “Cite this repository” uses [CITATION.cff](CITATION.cff).
 
 ## Consulting
 
