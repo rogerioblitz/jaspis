@@ -1,0 +1,17 @@
+# Original sources (exports, presentations, research files): local only, never committed.
+data/
+sources/
+
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+build/
+.idea/
+.vscode/
+
+# Internal working notes (vendor internals, unpublished figures): never committed.
+internal/
+
+# Factsheet source (only the rendered PDF is published)
+docs/factsheet.html

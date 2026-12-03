@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you refer to JASPIS, please cite the publication below."
+title: "JASPIS – concept and architecture"
+type: software
+authors:
+  - family-names: Blitz
+    given-names: Rogério
+    orcid: "https://orcid.org/0000-0002-4505-4593"
+license: CC-BY-NC-ND-4.0
+version: 1.0.0
+url: "https://rogerioblitz.com"
+preferred-citation:
+  type: conference-paper
+  title: "Generische Erstellung von Formularen mit Jaspis"
+  authors:
+    - family-names: Blitz
+      given-names: Rogério
+      affiliation: "Universitätsklinikum Münster"
+    - family-names: Dugas
+      given-names: Martin
+      affiliation: "Westfälische Wilhelms-Universität Münster"
+  collection-title: "62. Jahrestagung der Deutschen Gesellschaft für Medizinische Informatik, Biometrie und Epidemiologie e.V. (GMDS)"
+  conference:
+    name: "GMDS 2017"
+    city: Oldenburg
+    country: DE
+    date-start: 2017-09-17
+    date-end: 2017-09-21
+  publisher:
+    name: "German Medical Science GMS Publishing House"
+    city: Düsseldorf
+  year: 2017
+  number: "DocAbstr. 286"
+  doi: "10.3205/17gmds117"

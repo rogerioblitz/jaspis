@@ -1,0 +1,58 @@
+{
+  "title": "JASPIS – generic, standards-based generation of forms and documents as a service: concept and architecture",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "<p>Concept and architecture of <strong>JASPIS</strong>, a library and backend service that generated report definitions for the open-source engine JasperReports from a structured description, inside the hospital information system. At University Hospital Münster it produced the invoice forms for all billing types in real time; changes were made by regenerating the forms instead of editing them by hand.</p><p>This record supplements the GMDS 2017 conference abstract (doi:10.3205/17gmds117). It describes the problem (about 7.4 million invoices per year across 27 billing types and about 250 change requests per year), the design principles (single description, generation over editing, factories per element type, service instead of desktop tool), the library of 23 modules, the generation pipeline, the data flow and the published results for Q1/2017: 20 invoice forms, 1,742,715 invoices created without errors, 3,341 lines of code generated generically, 432 data sets passed to the report engine and 60 change requests resolved automatically.</p><p>Documentation only; the original implementation, configuration and data are not included.</p>",
+  "creators": [
+    {
+      "name": "Blitz, Rogério",
+      "orcid": "0000-0002-4505-4593"
+    }
+  ],
+  "license": "cc-by-nc-nd-4.0",
+  "language": "eng",
+  "keywords": [
+    "document generation",
+    "report generation",
+    "JasperReports",
+    "hospital information system",
+    "hospital invoicing",
+    "generic forms",
+    "factory pattern",
+    "XML",
+    "medical informatics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3205/17gmds117",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "10.5281/zenodo.24773345",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "10.3205/17gmds110",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "10.1055/s-0040-1710023",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.2196/26681",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "ORBIS, JasperReports and Jaspersoft are trademarks of their owners. JASPIS is independent work and is neither a product of, nor endorsed by, these vendors."
+}
